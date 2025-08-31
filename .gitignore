@@ -1,0 +1,10 @@
+# Build output
+target/
+
+# IDE-specific files
+nbactions.xml
+*.iml
+.idea/
+.project
+.classpath
+.settings/
